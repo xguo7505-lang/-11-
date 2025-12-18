@@ -1,0 +1,7 @@
+{
+  "name": "Particle Vision Pro v2.1",
+  "description": "A high-performance 3D particle interaction system utilizing MediaPipe for precise gesture control. Experience immersive glass-morphism UI and fluid particle morphing driven by your hands.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
